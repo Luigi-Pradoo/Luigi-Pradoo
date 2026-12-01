@@ -1,148 +1,164 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:0D1117&height=200&section=header&text=Luigi%20Prado&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=34&desc=Engenharia%20de%20Telecomunica%C3%A7%C3%B5es%20%40%20INATEL%20%7C%20IA%20%26%20Vis%C3%A3o%20Computacional&descAlignY=54&descSize=16"/>
+<!-- ============================== HEADER ============================== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:4C1D95,100:8B5CF6&height=220&section=header&text=Luigi%20Prado&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Engenharia%20de%20Telecomunica%C3%A7%C3%B5es%20%40%20INATEL%20%E2%80%A2%20IA%20%26%20Vis%C3%A3o%20Computacional&descAlignY=58&descSize=17" alt="Luigi Prado" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=820&height=60&lines=Vis%C3%A3o+computacional+para+o+mundo+real;Segmenta%C3%A7%C3%A3o+de+imagens+SAR+%7C+INATEL+%C3%97+ITA;1%C2%BA+lugar+%E2%80%94+Hackathon+Construtech+Inatel;Instrutor+do+Curso+de+IA+do+b%C3%A1sico+ao+avan%C3%A7ado)](https://github.com/Luigi-Pradoo)
+<a href="https://github.com/Luigi-Pradoo">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=A78BFA&center=true&vCenter=true&width=760&height=50&lines=Vis%C3%A3o+computacional+para+o+mundo+real+%F0%9F%9B%B0%EF%B8%8F;Segmenta%C3%A7%C3%A3o+de+imagens+SAR+%E2%80%94+INATEL+%C3%97+ITA;%F0%9F%A5%87+1%C2%BA+lugar+%E2%80%94+Hackathon+Construtech+Inatel;Instrutor+do+Curso+de+IA+%E2%80%94+do+NumPy+ao+Deep+Learning" alt="Typing SVG" />
+</a>
 
-<a href="mailto:luigiprado012@gmail.com"><img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335"></a>
-<a href="https://linkedin.com/in/luigi-prado-raimundo"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"></a>
-<a href="https://perceptra.solutions"><img src="https://img.shields.io/badge/Perceptra-0D1117?style=for-the-badge&logo=googlechrome&logoColor=A78BFA"></a>
+<br/>
+
+<a href="https://www.linkedin.com/in/luigi-prado-raimundo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:luigiprado012@gmail.com"><img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://perceptra.solutions"><img src="https://img.shields.io/badge/Perceptra-1E1B4B?style=for-the-badge&logo=googlechrome&logoColor=A78BFA" alt="Perceptra"/></a>
+<img src="https://img.shields.io/badge/Santa%20Rita%20do%20Sapuca%C3%AD%20%E2%80%93%20MG-0D1117?style=for-the-badge&logo=googlemaps&logoColor=A78BFA" alt="Localização"/>
 
 </div>
 
----
+<br/>
 
-### 👋 Sobre mim
+## 👨‍💻 Sobre mim
 
-Estudante de **Engenharia de Telecomunicações** no **INATEL** (Santa Rita do Sapucaí – MG) e pesquisador nos Laboratórios de Telecom. Trabalho aplicando **Inteligência Artificial a problemas reais** — principalmente **visão computacional**, **segmentação semântica** e **sensoriamento remoto**.
+Estudante de **Engenharia de Telecomunicações** no **INATEL** e pesquisador nos Laboratórios de Telecom.
+Gosto de tirar a IA do notebook e levar para **problemas reais** — visão computacional, segmentação semântica e sensoriamento remoto.
 
 ```python
-luigi = {
-    "formação":   "Engenharia de Telecomunicações @ INATEL",
-    "pesquisa":   "Segmentação de pistas clandestinas em imagens SAR (INATEL × ITA)",
-    "ensino":     "Instrutor do Curso de IA — do NumPy ao Deep Learning",
-    "segurança":  "CTFs com a CSteam do INATEL (reversing, crypto, mobile)",
-    "explorando": ["SAM / SAM 2", "modelos de difusão (DDPM)", "segurança de LLMs"],
-}
+class Luigi:
+    curso     = "Engenharia de Telecomunicações @ INATEL"
+    pesquisa  = "Pistas de pouso clandestinas em imagens SAR (INATEL × ITA)"
+    ensino    = "Instrutor do Curso de IA — do NumPy ao Deep Learning"
+    seguranca = "CTFs com a CSteam do INATEL"
+    agora     = ["artigo IEEE da IC SAR", "artigo do Perceptra", "segurança de LLMs (mestrado)"]
 ```
 
----
+<br/>
 
-### 🏆 Destaques
+## 🏆 Projetos em destaque
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🥇 Perceptra — 1º lugar
-**4º Hackathon Construtech do Inatel** (maratona de 36h)
+### 🥇 Perceptra
+<sub>**1º lugar · 4º Hackathon Construtech Inatel** (36h)</sub>
 
-Plataforma que une **câmeras + visão computacional + edge computing** para monitorar canteiros de obras: EPIs, intrusões, trincas e conformidade. A IA recomenda, o engenheiro decide.
+Câmeras + visão computacional + edge computing para monitorar canteiros de obras: EPIs, intrusões, trincas e conformidade. *A IA recomenda, o engenheiro decide.*
 
-[![Repo](https://img.shields.io/badge/Front--end-Perceptra--Solutions-8B5CF6?style=flat-square&logo=github)](https://github.com/Perceptra-Solutions/Front-end)
-[![Site](https://img.shields.io/badge/site-perceptra.solutions-A78BFA?style=flat-square)](https://perceptra.solutions)
+<a href="https://perceptra.solutions"><img src="https://img.shields.io/badge/Site-perceptra.solutions-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white"/></a>
+<a href="https://github.com/Perceptra-Solutions/Front-end"><img src="https://img.shields.io/badge/Código-Front--end-0D1117?style=flat-square&logo=github&logoColor=white"/></a>
 
-`React` `TypeScript` `Tailwind` `three.js` `YOLO`
+<img src="https://skillicons.dev/icons?i=react,ts,tailwind,threejs&theme=dark" height="30"/>
 
 </td>
 <td width="50%" valign="top">
 
-#### 🛰️ Pistas clandestinas em imagens SAR
-**Iniciação científica — parceria INATEL × ITA**
+### 🛰️ Pistas clandestinas em SAR
+<sub>**Iniciação científica · INATEL × ITA**</sub>
 
-Detecção e segmentação de pistas de pouso clandestinas na Amazônia a partir de imagens **Sentinel-1 (SAR)**. Pipeline com **SAM / SAM 2**, **YOLOv8-seg/OBB**, **U-Net**, busca de hiperparâmetros com **Optuna** e geração de dados sintéticos com **DDPM**.
+Detecção e segmentação de pistas de pouso clandestinas na Amazônia com imagens **Sentinel-1**. SAM / SAM 2, YOLOv8-seg, U-Net, Optuna e dados sintéticos com DDPM.
 
-`PyTorch` `AutoGluon` `SAM` `Optuna` `Albumentations`
+<img src="https://img.shields.io/badge/status-em%20andamento-A78BFA?style=flat-square"/>
+<img src="https://img.shields.io/badge/artigo-IEEE-0D1117?style=flat-square&logo=ieee&logoColor=white"/>
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,opencv&theme=dark" height="30"/>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🎓 Curso de IA — do básico ao avançado
-Material completo que uso para ministrar aulas diárias a uma turma iniciante: Python, EDA, pipelines do scikit-learn e **algoritmos de ML implementados do zero com NumPy** (regressão, gradiente descendente, KNN, Naive Bayes, árvores, PCA, SVM).
+### 🎓 Curso de IA — básico ao avançado
+<sub>**Material das aulas que ministro no INATEL**</sub>
 
-[![Repo](https://img.shields.io/badge/repo-Curso--de--IA-8B5CF6?style=flat-square&logo=github)](https://github.com/Luigi-Pradoo/Curso-de-IA-Basico-ao-Avancado)
+Python, EDA, pipelines do scikit-learn e **algoritmos de ML implementados do zero com NumPy**: regressão, gradiente descendente, KNN, Naive Bayes, árvores, PCA, SVM.
 
-`Python` `NumPy` `pandas` `scikit-learn`
+<a href="https://github.com/Luigi-Pradoo/Curso-de-IA-Basico-ao-Avancado"><img src="https://img.shields.io/badge/Repositório-Curso--de--IA-8B5CF6?style=flat-square&logo=github&logoColor=white"/></a>
+
+<img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" height="30"/>
 
 </td>
 <td width="50%" valign="top">
 
-#### 🗣️ AiTutor
-**PWA de tutor de idiomas com IA** (FETIN 2026): quizzes, vocabulário e conversação gerados sob medida pelo **Gemini**, com prática por voz e acompanhamento de progresso.
+### 🗣️ AiTutor
+<sub>**FETIN 2026**</sub>
 
-[![Repo](https://img.shields.io/badge/repo-AiTutor-8B5CF6?style=flat-square&logo=github)](https://github.com/Luigi-Pradoo/AiTutor)
+PWA de tutor de idiomas com IA: quizzes, vocabulário e conversação gerados sob medida pelo **Gemini**, prática por voz e acompanhamento de progresso.
 
-`React` `Vite` `PWA` `Gemini API`
+<a href="https://aitutor-newproject.vercel.app"><img src="https://img.shields.io/badge/Demo-online-8B5CF6?style=flat-square&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/Luigi-Pradoo/AiTutor"><img src="https://img.shields.io/badge/Código-AiTutor-0D1117?style=flat-square&logo=github&logoColor=white"/></a>
+
+<img src="https://skillicons.dev/icons?i=react,vite,js&theme=dark" height="30"/>
 
 </td>
 </tr>
 </table>
 
----
-
-### 🧩 Outros projetos
+<details>
+<summary><b>🧩 Ver outros projetos</b></summary>
+<br/>
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| [**PC Mania**](https://github.com/Luigi-Pradoo/PCMania) | Sistema de compras de uma loja de computadores — POO em Java com UML, herança, composição e agregação | `Java` |
 | [**Luva Inteligente**](https://github.com/Luigi-Pradoo/Fetin-auxilio) | Luva com estímulo vibrotátil para auxílio no controle de tremores + painel web (FETIN 2026) | `ESP32` `Angular` `Firebase` |
 | **Vision Health** | Retinógrafo acoplável ao smartphone com lente asférica 20D (FETIN 2026) | `Hardware` `Óptica` |
+| [**PC Mania**](https://github.com/Luigi-Pradoo/PCMania) | Sistema de compras de uma loja de computadores — POO em Java com UML | `Java` |
 | [**POO em Java (C06)**](https://github.com/Luigi-Pradoo/Programa-o-Orientada-Objeto-Java---C06-) | Exercícios da disciplina de Programação Orientada a Objetos | `Java` |
 | **Sistemas Microcontrolados** | Projetos bare-metal no ATmega328P (registradores, interrupções, timers) | `C` `AVR` |
 
----
+</details>
 
-### 🛠️ Stack
+<br/>
+
+## 🛠️ Tecnologias
 
 <div align="center">
 
-**IA & Dados**<br>
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv&theme=dark" /><br>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,c,cpp,java,js,ts&theme=dark&perline=10" alt="IA e linguagens"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=react,angular,tailwind,arduino,firebase,vercel,git,linux,vscode,latex&theme=dark&perline=10" alt="Web, embarcados e ferramentas"/>
+
+<br/>
+
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-0D1117?style=flat-square&logo=huggingface&logoColor=FFD21E)
 ![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=flat-square&logo=numpy&logoColor=4DABCF)
-![Pandas](https://img.shields.io/badge/pandas-0D1117?style=flat-square&logo=pandas&logoColor=E70488)
-![YOLO](https://img.shields.io/badge/YOLO-0D1117?style=flat-square&logo=yolo&logoColor=00FFFF)
-![Roboflow](https://img.shields.io/badge/Roboflow-0D1117?style=flat-square&logo=roboflow&logoColor=A78BFA)
+![pandas](https://img.shields.io/badge/pandas-0D1117?style=flat-square&logo=pandas&logoColor=E70488)
+![YOLO](https://img.shields.io/badge/YOLO-0D1117?style=flat-square)
+![SAM](https://img.shields.io/badge/SAM%20%2F%20SAM%202-0D1117?style=flat-square)
+![Roboflow](https://img.shields.io/badge/Roboflow-0D1117?style=flat-square)
 ![Colab](https://img.shields.io/badge/Colab-0D1117?style=flat-square&logo=googlecolab&logoColor=F9AB00)
 
-**Linguagens, Web & Embarcados**<br>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,react,angular,tailwind,arduino&theme=dark" />
-
-**Ferramentas**<br>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,latex,firebase,vercel&theme=dark" />
-
 </div>
 
----
+<br/>
 
-### 📊 Atividade
+## 📊 Atividade no GitHub
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Luigi-Pradoo&show_icons=true&count_private=true&hide_border=true&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&bg_color=0D1117" alt="Estatísticas" />
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Luigi-Pradoo&layout=compact&hide_border=true&title_color=A78BFA&text_color=C9D1D9&bg_color=0D1117" alt="Linguagens" />
+<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Contribuições"/>
 
-<img src="https://streak-stats.demolab.com?user=Luigi-Pradoo&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakNum=C9D1D9&currStreakLabel=A78BFA&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="Sequência de contribuições" />
+<img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="Estatísticas"/>
+<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Linguagens mais usadas"/>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luigi-Pradoo/Luigi-Pradoo/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Luigi-Pradoo/Luigi-Pradoo/output/snake-light.svg"/>
+  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/Luigi-Pradoo/Luigi-Pradoo/output/snake-dark.svg"/>
+</picture>
 
 </div>
 
----
-
-### 🔭 Agora
-
-- 🛰️ Fechando experimentos da IC de segmentação SAR e escrevendo o artigo (IEEE)
-- 📝 Escrevendo o artigo técnico do **Perceptra**
-- 👨‍🏫 Ministrando o Curso de IA — módulo de *Machine Learning na mão, com NumPy*
-- 🔐 Estudando **vulnerabilidades em LLMs** como tema de mestrado
+<br/>
 
 <div align="center">
 
-<br>
-
-**Bora conversar sobre visão computacional, SAR ou IA aplicada?** → [luigiprado012@gmail.com](mailto:luigiprado012@gmail.com)
+**Bora conversar sobre visão computacional, SAR ou IA aplicada?**
+<br/>
+[luigiprado012@gmail.com](mailto:luigiprado012@gmail.com) · [LinkedIn](https://www.linkedin.com/in/luigi-prado-raimundo/)
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:8B5CF6&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,55:4C1D95,100:0D1117&height=120&section=footer" alt=""/>

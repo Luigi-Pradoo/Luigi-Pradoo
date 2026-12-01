@@ -1,0 +1,55 @@
+name: Atualizar visuais do perfil
+
+# Gera os cards de estatística e a cobrinha de contribuições
+# dentro do próprio repositório, para não depender de servidores
+# externos que vivem caindo.
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # todo dia, ~03:17 de Brasília
+  workflow_dispatch:
+  push:
+    branches: [main, redesign]
+    paths:
+      - "README.md"
+      - ".github/workflows/profile-visuals.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  summary-cards:
+    name: Cards de estatística
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          # Usa um token pessoal se você criar o secret SUMMARY_GITHUB_TOKEN
+          # (inclui contribuições privadas); senão, usa o token padrão.
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: ${{ github.ref_name }}
+          UTC_OFFSET: -3
+          THEME: github_dark
+
+  snake:
+    name: Cobrinha de contribuições
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#A78BFA&color_dots=#161B22,#2E1065,#5B21B6,#7C3AED,#A78BFA
+            dist/snake-light.svg?palette=github-light&color_snake=#7C3AED&color_dots=#EBEDF0,#DDD6FE,#A78BFA,#7C3AED,#4C1D95
+
+      - name: Publicar no branch output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
